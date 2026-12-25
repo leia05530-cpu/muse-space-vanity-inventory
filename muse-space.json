@@ -1,0 +1,25 @@
+{
+  "spec": "1",
+  "name": "美妆梳妆台库存",
+  "version": "1.0.0",
+  "category": "生活",
+  "tags": [
+    "美妆库存",
+    "色号管理",
+    "临期提醒",
+    "MOTD"
+  ],
+  "summary": "彩妆护肤库存色号开封，临期提醒防重复买",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}
